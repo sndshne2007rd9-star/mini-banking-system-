@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+secondaryBackgroundColor = "#F1F5F4"
+baseRadius = "medium"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Only this computer can open the app (it has no login).
+address = "localhost"
